@@ -16,6 +16,7 @@ public class Uloha05a
 
         System.out.println(utcTime1);
 
+        // NA DOMA: najít si přepínač kterým se to specifikuje
         var utcTime2 = LocalDateTime
                 .of(2025, 10, 26, 2, 30)
                 .atZone(ZoneId.of("Europe/Prague"))

@@ -10,7 +10,7 @@ public class Uloha07b
         // TODO 1: Oprav regulární výraz, aby se vypisovala data
         String string = "Testy budou dva, jeden na sedmém cvičení (6.11.2027), druhý na posledním cvičení (18.12.2027). ";
         System.out.println("Datumy:");
-        printAllMatches(string,Pattern.compile("\\d+"));
+        printAllMatches(string,Pattern.compile("\\d+\\.\\d+\\.\\d+"));
 
         // TODO 2: Oprav regulární výraz, aby se vypisovala města
         String string2="Nové Město nad Metují + Náchod + Trutnov / Kostelec nad Orlicí / Brandýs nad Labem-Stará Boleslav";

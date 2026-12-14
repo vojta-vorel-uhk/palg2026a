@@ -11,6 +11,9 @@ public class Uloha05b
         var zoned = ZonedDateTime.of(wallclock,newYorkZone);
         var instant = zoned.toInstant();
 
+        var zone = ZoneId.of("Europe/Prague");
+        var pragueTime= instant.atZone(zone);
+        System.out.println(pragueTime);
         // TODO: Hodiny na zdi v New Yorku ukazovaly 18.12.2025, 19:20
         //  Vypiš, jaký datum a čas byl v Praze
     }
